@@ -2,8 +2,8 @@
 ## Fecha: 31/01/2017
 
 ## **Participantes:**
-* Daniel
-* Daniel
+* Daniel Iglesias
+* Daniel González
 * Alan
 * Daniel Toimil
 
